@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats (sample data): 640 commits, 42 pull requests, 9 issues, 18 stars, 12 repos" src="profile/cards/stats-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Top languages (sample data): Python, Jupyter Notebook, TypeScript, HTML" src="profile/cards/languages-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats: 25 commits, 0 pull requests, 0 issues, 0 stars, 3 repos" src="profile/cards/stats-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Top languages: JavaScript, Python, HTML, CSS" src="profile/cards/languages-light.svg" width="49%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contributions in the last year (sample data): 1079 total" src="profile/cards/streak-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contributions in the last year: 29 total" src="profile/cards/streak-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
