@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="254" viewBox="0 0 1280 254" role="img" aria-labelledby="title" xml:space="preserve">
+<title id="title">LibraryDesk: Library lending REST API with 13 endpoints, JWT auth, role-based access and 22 pytest tests, live on Render (librarydesk.onrender.com).</title>
+<style>@font-face{font-family:'JBM';font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}
+@font-face{font-family:'JBM';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAToABAAAAAACWAAAASMAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAbBEICoZshUQLHgABNgIkAzgEIAWEJgcgDAcbggdRlFHOQGRfJPBULC83RCpWcSEQsNVHIH5tBnOMhHhkXOKhfq183X92DjAAbFMpT6B41Nkg2WgAFBpQqbBGoRb+fn/fuV+eDiApyUs+QKFsTvvzdtmbXf8fgCvPBICqHFuolPtArO7cqf8BemHnf37hH/dOe43t6XwYeJhxNKfOTcvHogIq4c7HGiBdtMACLED7g+4yvtHp6gMFhgGpEorQUgv9+oVBw0Jg0FxZaOPm8yNEVND7HwQGrbXkk8wuHsVMGVKIPbtORTEtiCKLXnH0BCFCBFFCBaDfWctW1c6vssnPWuSlbIAd2fCYMA5fkAzYZANxbl8P4IWNvNLurlPa0V0IPf+5RS7PXSwUFEK/xFQ+LOW7cIA1EQ6dxUQ0JkwVUISMcYBAQtT5mWxA/geJgqn8AlMFNMBkGX5pozMchSMweD1BczFk/R/cW6+88NQzD9wubI8M0dMYGAVzgTEiiK3ATGAqACmklD1FzxVnHUcLsayxqY4FQtomUh0tzMQTGxuQvevrKBlkrhH0vlWEOJsxtCFpfJPo28KY6FtE4/NmaGtLLw0SEUjcd0ye2CIINP4eehfydHoJESAmhkQs6GtMpKQ1R99q61iGGlaMm6jaPrgBhsk8PDFnidfXM8qx+zGB6YjQpmHATEzDSyo1DSWjzgvY16d1UNOUzvg2+PYbbPhURD5SyZsXVSgkktCdt6gi7tfQ+4ZM2tiAi+soKSUbp93eML+7ZZmBSyvGPxJ9n/DEB+h9H7G7E17p4lEUrB/kUVzpGp5Rn0n9IfU1f6hMKNntKqYa4Qs3KS8tMq4ipWBMLvCUChOi2zlRbRk5RY2FyU1tuUbuXmkh9lmkPykOGOHtOfEjIZ0bGBMZ8N6qrH236w693/p9QExkYEJBXd5sbkFdd4UiRTOuSVHIU9Xj6lSQcINLSNdcv3E/19wSMjioGLl3QQLfvd1F5FnRoR3cnmgYaOOWSVFdbsanBETWfw54WGf7/Ek9xO52TaYMbU3e5z6ynBk6SzmHCV5zmW1M2v680WlFVXmCAVuyTKEMI1PBhOOTxdcE23aZf+VJZGu21r33ArhZWilh4VEliUW8zKo4emCX81NHnrjaxsoiKZibp50ZGRFbmVoO959Frsyzx4rMmnV9NYHtrOYcs0HODqzp4720t3/Ja78CNB6wAdSgbQDTegHshJknoxvcQgBIijFZMHeQo+v5m1Po14Cvqw/uZPvvLv/Y878tQ2aU30ItQfCrHdlImF39JpAtOZqN9x5OwMAELrCVPsMtfMPql+rAF4FRN/V7rfZ5WJEYckkR1QA++wUxzPWPqd9nLNb5w8pyv9gy21ZcW6osEQybjrV+n3HMsMHPHBfDLgoJRnZgwog4hBcUDoNlOqKYlnQYjsxwoZApepYUItIzis7AcZNFY/2y1cjI0l5s6cVi3fbPHS3NI2rL6v3nryhUHv0p6ouZh6ez6JECqoYL9rqlU/AohG2vBYuJpdC1zE2fs0wqw8zAAIOT5lpwfcT31htEaHTwxHCL3yZfr8gYCNnvo9cCVwEAAAA=) format('woff2')}
+text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+@keyframes pop{0%{transform:scale(0);opacity:0}2.5%{transform:scale(1.2);opacity:1}4%{transform:scale(1)}86%{transform:scale(1);opacity:1}89%,100%{transform:scale(0);opacity:0}}.pop{animation:pop 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes up0{0%,2%{transform:translateY(10px);opacity:0}6%{transform:translateY(0);opacity:1}86%{transform:translateY(0);opacity:1}89%,100%{transform:translateY(0);opacity:0}}.up0{animation:up0 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes up1{0%,5%{transform:translateY(10px);opacity:0}9%{transform:translateY(0);opacity:1}86%{transform:translateY(0);opacity:1}89%,100%{transform:translateY(0);opacity:0}}.up1{animation:up1 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes up2{0%,8%{transform:translateY(10px);opacity:0}12%{transform:translateY(0);opacity:1}86%{transform:translateY(0);opacity:1}89%,100%{transform:translateY(0);opacity:0}}.up2{animation:up2 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+.d0{animation-delay:0.00s}
+.d4{animation-delay:0.08s}
+.d7{animation-delay:0.14s}
+.d11{animation-delay:0.22s}
+.d14{animation-delay:0.28s}
+.d18{animation-delay:0.36s}
+.d21{animation-delay:0.42s}
+.d25{animation-delay:0.50s}
+.d28{animation-delay:0.56s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x="0.75" y="0.75" width="1278.5" height="252.5" rx="10" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+<g class="up0"><rect x="40" y="38" width="22" height="26" rx="3" fill="none" stroke="#FF5A5E" stroke-width="2.5"/><rect x="45" y="44" width="12" height="3" fill="#FF5A5E"/>
+<text x="76" y="60" font-size="30" font-weight="700" fill="#FF5A5E">LibraryDesk</text>
+<text x="40" y="94" font-size="16" fill="#A98F8B">YKrishnaSubramanian/librarydesk</text>
+</g>
+<g class="up1">
+<text x="40" y="136" font-size="18" fill="#FBF3EC">Library lending REST API with 13 endpoints, JWT auth, role-based access and 22 pytest tests,</text>
+<text x="40" y="164" font-size="18" fill="#FBF3EC">live on Render (librarydesk.onrender.com).</text>
+</g>
+<g class="up2">
+<rect x="40" y="207" width="14" height="14" rx="3" fill="#FF5A5E"/>
+<text x="62" y="220" font-size="16" fill="#FBF3EC">Python</text>
+<rect x="141.6" y="201" width="78.8" height="26" rx="4" fill="#24100F"/>
+<text x="151.6" y="219" font-size="14" fill="#FBF3EC">FastAPI</text>
+<rect x="230.4" y="201" width="104" height="26" rx="4" fill="#24100F"/>
+<text x="240.4" y="219" font-size="14" fill="#FBF3EC">PostgreSQL</text>
+<rect x="344.4" y="201" width="45.2" height="26" rx="4" fill="#24100F"/>
+<text x="354.4" y="219" font-size="14" fill="#FBF3EC">JWT</text>
+<text x="1240" y="220" font-size="16" fill="#FF5A5E" text-anchor="end">librarydesk.onrender.com</text>
+<path d="M987.6 218l10-10M990.6 208h7v7" fill="none" stroke="#FF5A5E" stroke-width="2" stroke-linecap="square"/>
+</g>
+<rect x="1114" y="30" width="22" height="22" rx="3" fill="#5A0D12" class="pop d0"/>
+<rect x="1140" y="30" width="22" height="22" rx="3" fill="#24100F" class="pop d4"/>
+<rect x="1166" y="30" width="22" height="22" rx="3" fill="#FF5A5E" class="pop d7"/>
+<rect x="1192" y="30" width="22" height="22" rx="3" fill="#24100F" class="pop d11"/>
+<rect x="1218" y="30" width="22" height="22" rx="3" fill="#5A0D12" class="pop d14"/>
+<rect x="1114" y="56" width="22" height="22" rx="3" fill="#E1141A" class="pop d4"/>
+<rect x="1140" y="56" width="22" height="22" rx="3" fill="#24100F" class="pop d7"/>
+<rect x="1166" y="56" width="22" height="22" rx="3" fill="#24100F" class="pop d11"/>
+<rect x="1192" y="56" width="22" height="22" rx="3" fill="#24100F" class="pop d14"/>
+<rect x="1218" y="56" width="22" height="22" rx="3" fill="#E1141A" class="pop d18"/>
+<rect x="1114" y="82" width="22" height="22" rx="3" fill="#24100F" class="pop d7"/>
+<rect x="1140" y="82" width="22" height="22" rx="3" fill="#24100F" class="pop d11"/>
+<rect x="1166" y="82" width="22" height="22" rx="3" fill="#24100F" class="pop d14"/>
+<rect x="1192" y="82" width="22" height="22" rx="3" fill="#24100F" class="pop d18"/>
+<rect x="1218" y="82" width="22" height="22" rx="3" fill="#24100F" class="pop d21"/>
+<rect x="1114" y="108" width="22" height="22" rx="3" fill="#5A0D12" class="pop d11"/>
+<rect x="1140" y="108" width="22" height="22" rx="3" fill="#E1141A" class="pop d14"/>
+<rect x="1166" y="108" width="22" height="22" rx="3" fill="#24100F" class="pop d18"/>
+<rect x="1192" y="108" width="22" height="22" rx="3" fill="#E1141A" class="pop d21"/>
+<rect x="1218" y="108" width="22" height="22" rx="3" fill="#5A0D12" class="pop d25"/>
+<rect x="1114" y="134" width="22" height="22" rx="3" fill="#24100F" class="pop d14"/>
+<rect x="1140" y="134" width="22" height="22" rx="3" fill="#24100F" class="pop d18"/>
+<rect x="1166" y="134" width="22" height="22" rx="3" fill="#5A0D12" class="pop d21"/>
+<rect x="1192" y="134" width="22" height="22" rx="3" fill="#24100F" class="pop d25"/>
+<rect x="1218" y="134" width="22" height="22" rx="3" fill="#24100F" class="pop d28"/>
+</svg>

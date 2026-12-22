@@ -1,0 +1,64 @@
+{
+  "username": "YKrishnaSubramanian",
+  "name": "YOGESH",
+  "role": "AI Engineer | LLMs, RAG & Agentic AI",
+  "location": "McKinney, TX, USA",
+  "photo": {
+    "style": "contribution",
+    "_style": "contribution = photo in GitHub's 5 levels, photo = 7 shades, avatar = pixel-art cartoon",
+    "path": "profile/avatar.jpg",
+    "crop": { "left": 135, "top": 655, "size": 465 }
+  },
+  "summary": {
+    "headline": "AI Engineer building LLM apps end to end",
+    "text": "Software engineer turned AI engineer. I take LLM ideas from first prompt to a tested, deployed service: RAG pipelines, LangGraph agents with MCP tools and LoRA/QLoRA fine-tuning, on the Claude and OpenAI APIs.",
+    "skills": [
+      { "label": "LLM apps", "text": "RAG that answers from **your data**, and agents that use tools **without breaking things**" },
+      { "label": "Fine-tuning", "text": "LoRA / QLoRA adapters on Hugging Face models, for when **prompting isn't enough**" },
+      { "label": "Evals", "text": "Test sets and holdouts that **prove a model works** before it reaches users" },
+      { "label": "Backend", "text": "Clean, typed APIs with FastAPI, Pydantic, PostgreSQL + pgvector and Docker" },
+      { "label": "Leadership", "text": "Led a team that **shipped a Claude-powered intent classifier**" },
+      { "label": "Shipped", "text": "LibraryDesk: a **fully tested** REST API with JWT auth and roles, **live on Render**" }
+    ]
+  },
+  "about": [
+    { "type": "feat", "message": "AI support copilot with RAG, agents & MCP (FastAPI + Claude)", "date": "Dec 2026" },
+    { "type": "wip", "message": "LangGraph agents with MCP tools & LoRA/QLoRA fine-tuning", "date": "Dec 2026" },
+    { "type": "ship", "message": "Holiday intent classifier with Claude API, led a 4-person team", "date": "Feb 2026" },
+    { "type": "edu", "message": "M.S. Business Analytics & AI, UT Dallas", "date": "Jan 2024 - Dec 2025" },
+    { "type": "init", "message": "started as a software engineer", "date": "Nov 2022" }
+  ],
+  "stack": [
+    { "name": "Claude API", "icon": "anthropic" },
+    { "name": "Claude Code", "icon": "claude" },
+    { "name": "OpenAI API", "icon": "api" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "LangGraph", "icon": "langgraph" },
+    { "name": "RAG", "icon": "rag" },
+    { "name": "MCP", "icon": "mcp" },
+    { "name": "Hugging Face", "icon": "huggingface" },
+    { "name": "LoRA / QLoRA", "icon": "lora" },
+    { "name": "Guardrails", "icon": "guardrails" },
+    { "name": "pgvector", "icon": "pgvector" },
+    { "name": "Python", "icon": "python" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Pydantic", "icon": "pydantic" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Docker", "icon": "docker" }
+  ],
+  "projects": [
+    {
+      "name": "LibraryDesk",
+      "url": "https://github.com/YKrishnaSubramanian/librarydesk",
+      "description": "Library lending REST API with 13 endpoints, JWT auth, role-based access and 22 pytest tests, live on Render (librarydesk.onrender.com).",
+      "language": "Python",
+      "tags": ["FastAPI", "PostgreSQL", "JWT"],
+      "live": "https://librarydesk.onrender.com"
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/YKrishnaSubramanian", "icon": "github", "handle": "github.com/YKrishnaSubramanian" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/ykrishnasubramanian", "icon": "linkedin", "handle": "in/ykrishnasubramanian" },
+    { "label": "Email", "url": "mailto:ykrishna.subramanian@gmail.com", "icon": "mail", "handle": "ykrishna.subramanian@gmail.com" }
+  ]
+}
