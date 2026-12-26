@@ -467,6 +467,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;whit
 <rect x="924" y="173" width="14" height="14" rx="2.5" fill="#F1E2DD" class="pop d80"/>
 <rect x="924" y="190" width="14" height="14" rx="2.5" fill="#F1E2DD" class="pop d80"/>
 <rect x="924" y="207" width="14" height="14" rx="2.5" fill="#F1E2DD" class="pop d81"/>
+<rect x="924" y="224" width="14" height="14" rx="2.5" fill="#F1E2DD" class="pop d81"/>
 <text x="74" y="110" font-size="13" fill="#7A5E5A">Jan</text>
 <text x="142" y="110" font-size="13" fill="#7A5E5A">Feb</text>
 <text x="210" y="110" font-size="13" fill="#7A5E5A">Mar</text>
@@ -496,7 +497,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;whit
 <g class="up0">
 <text x="982" y="120" font-size="26" font-weight="700" fill="#1E0B0C">29</text>
 <text x="982" y="145" font-size="15" fill="#1E0B0C">Total contributions</text>
-<text x="982" y="165" font-size="13" fill="#7A5E5A">Dec 21, 2025 - Dec 25, 2026</text>
+<text x="982" y="165" font-size="13" fill="#7A5E5A">Dec 21, 2025 - Dec 26, 2026</text>
 </g>
 <g class="up1">
 <text x="982" y="200" font-size="26" font-weight="700" fill="#1E0B0C">0 days</text>
