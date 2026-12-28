@@ -54,6 +54,13 @@
       "language": "Python",
       "tags": ["FastAPI", "PostgreSQL", "JWT"],
       "live": "https://librarydesk.onrender.com"
+    },
+    {
+      "name": "FreightDesk",
+      "url": "https://github.com/YKrishnaSubramanian/freightdesk",
+      "description": "Freight support backend with a FastAPI + SQLAlchemy API for shippers, loads and tickets. AI copilot on the roadmap.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLAlchemy", "PostgreSQL"]
     }
   ],
   "links": [

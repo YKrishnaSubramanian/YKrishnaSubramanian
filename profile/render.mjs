@@ -695,13 +695,19 @@ function projectsHeadingCard(c) {
   return k;
 }
 
-function projectCard(c, p, width) {
+// Layout of a project card. A half-width card puts the live link on its own line, as it won't fit beside the tags.
+function projectLayout(p, width) {
   const full = width === 1280;
   const ident = full ? 5 * 26 : 0;
-  const maxChars = Math.floor((width - 80 - (full ? ident + 40 : 0)) / (18 * CW));
-  const lines = wrap(p.description, maxChars);
+  const lines = wrap(p.description, Math.floor((width - 80 - (full ? ident + 40 : 0)) / (18 * CW)));
+  const liveLine = !full && !!p.live;
+  return { full, ident, lines, liveLine, h: Math.max(full ? 200 : 0, 140 + lines.length * 28 + 58 + (liveLine ? 34 : 0)) };
+}
+
+function projectCard(c, p, width, minH = 0) {
+  const { full, ident, lines, liveLine } = projectLayout(p, width);
   const repo = p.url.replace(/^https?:\/\/github\.com\//, '');
-  const h = Math.max(full ? 200 : 0, 140 + lines.length * 28 + 58);
+  const h = Math.max(minH, projectLayout(p, width).h);
   const k = new Card(width, h, c, 12);
   const pop = k.anim('pop', POP);
   const up = (i) => k.anim(`up${i}`, FADE_UP(2 + i * 3));
@@ -722,7 +728,12 @@ function projectCard(c, p, width) {
     row.push(`<rect x="${r(x)}" y="${by - 19}" width="${r(tw)}" height="26" rx="4" fill="${c.sq[0]}"/>`, k.text(x + 10, by - 1, tag, { size: 14 }));
     x += tw + 10;
   }
-  if (p.live) {
+  if (p.live && liveLine) {
+    const host = p.live.replace(/^https?:\/\//, '').replace(/\/$/, '');
+    const ly = 136 + lines.length * 28 + 8;
+    row.push(`<path d="M42 ${ly - 2}l10-10M45 ${ly - 12}h7v7" fill="none" stroke="${c.accent}" stroke-width="2" stroke-linecap="square"/>`);
+    row.push(k.text(64, ly, host, { size: 16, fill: c.accent }));
+  } else if (p.live) {
     const host = p.live.replace(/^https?:\/\//, '').replace(/\/$/, '');
     const lx = width - 40;
     const tx = lx - textWidth(host, 16);
@@ -802,7 +813,12 @@ const CARDS = [
   { id: 'languages', make: languagesCard, alt: `Top languages${sampleNote}: ${data.languages.slice(0, 4).map((l) => l.name).join(', ')}` },
   { id: 'streak', make: streakCard, alt: `Contributions in the last year${sampleNote}: ${data.calendar.total} total` },
   { id: 'projects', make: projectsHeadingCard, alt: 'Projects' },
-  ...projects.map((p, i) => ({ id: `project-${slugify(p.name)}`, make: (c) => projectCard(c, p, projectWidth(i)), alt: `${p.name}: ${p.description}`, href: p.url })),
+  ...projects.map((p, i) => {
+    // Cards in a pair share the taller one's height, so they line up side by side.
+    const mate = projectWidth(i) === 630 ? projects[i % 2 ? i - 1 : i + 1] : null;
+    const minH = mate ? projectLayout(mate, 630).h : 0;
+    return { id: `project-${slugify(p.name)}`, make: (c) => projectCard(c, p, projectWidth(i), minH), alt: `${p.name}: ${p.description}`, href: p.url };
+  }),
   ...config.links.map((l) => ({ id: `link-${slugify(l.label)}`, make: (c) => linkCard(c, l), alt: `${l.label}: ${l.handle}`, href: l.url })),
   { id: 'footer', make: footerCard, alt: 'git push origin main: Everything up-to-date' },
 ];

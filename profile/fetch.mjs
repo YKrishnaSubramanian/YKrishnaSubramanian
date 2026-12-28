@@ -38,7 +38,8 @@ const base = await gql(
       followers { totalCount }
       pullRequests { totalCount }
       issues { totalCount }
-      publicRepos: repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
+      # Repos I own that are public and not forks (matches the stars and languages below).
+      publicRepos: repositories(first: 1, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) { totalCount }
       contributionsCollection {
         contributionYears
         contributionCalendar {

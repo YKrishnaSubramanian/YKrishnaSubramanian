@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats: 25 commits, 0 pull requests, 0 issues, 0 stars, 3 repos" src="profile/cards/stats-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Top languages: JavaScript, Python, HTML, CSS" src="profile/cards/languages-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats: 41 commits, 0 pull requests, 0 issues, 0 stars, 4 repos" src="profile/cards/stats-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Top languages: Python, JavaScript, HTML, CSS" src="profile/cards/languages-light.svg" width="49%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contributions in the last year: 29 total" src="profile/cards/streak-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contributions in the last year: 46 total" src="profile/cards/streak-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -26,7 +26,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/YKrishnaSubramanian/librarydesk"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-librarydesk-dark.svg"><img alt="LibraryDesk: Library lending REST API with 13 endpoints, JWT auth, role-based access and 22 pytest tests, live on Render (librarydesk.onrender.com)." src="profile/cards/project-librarydesk-light.svg" width="100%"></picture></a>
+<a href="https://github.com/YKrishnaSubramanian/librarydesk"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-librarydesk-dark.svg"><img alt="LibraryDesk: Library lending REST API with 13 endpoints, JWT auth, role-based access and 22 pytest tests, live on Render (librarydesk.onrender.com)." src="profile/cards/project-librarydesk-light.svg" width="49%"></picture></a>
+<a href="https://github.com/YKrishnaSubramanian/freightdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-freightdesk-dark.svg"><img alt="FreightDesk: Freight support backend with a FastAPI + SQLAlchemy API for shippers, loads and tickets. AI copilot on the roadmap." src="profile/cards/project-freightdesk-light.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
